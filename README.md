@@ -14,11 +14,20 @@ This project generates an automated HTML report summarizing information regardin
 | `Makefile` | Defines the workflow for generating the report |
 | `report.Rmd` | R Markdown source file for the report |
 | `renv.lock` | Records R package dependencies |
+| `Dockerfile` | Contains instructions for building a Docker image |
+
 
 ## Building the Report
 
 To build the report, open a terminal in the main project directory and run `make`.
 
-- The completed report will be saved as `report.html` in the main project directory.
+- The completed report will be saved as `report.html` in the report folder.
 - To remove generated outputs, run `make clean` in the terminal.
 - To restore the project's R package environment, run `make install` in the terminal. This will install the package versions specified in `renv.lock`.
+
+## Building Docker Image and Running Docker Container
+
+To build a Docker image, run `make project_image` in the terminal.
+
+To run the container and generate the report, run `make docker-run` in the terminal. This will compile the generated report in the `report` directory.
+

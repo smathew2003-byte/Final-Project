@@ -1,7 +1,9 @@
 here::i_am(
-  "code/render_report.R"
+  "Code/render_report.R"
 )
 
 rmarkdown::render(
-  here::here("Report.Rmd")
+  input = here::here("Report.Rmd"),
+  output_file = "Report.html",
+  output_dir = here::here("report")
 )
