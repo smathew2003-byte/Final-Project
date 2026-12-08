@@ -17,19 +17,16 @@ clean:
 	rm -f Output/*.rds
 	rm -f Output/*.png
 	rm -f Output/*.html
-	rm -f Report.html
 	rm -f .R
-	rm -rf Report
+	rm -rf report
+	rm -rf report/*
 
 # Rule to build Docker image
-#project_image:
-#	docker build -t smathew2003/bacterial-coinfection:latest .
-
 project_image:	
 	DOCKER_BUILDKIT=0 docker build -t smathew2003/bacterial-coinfection:latest .
 
 # Rule to run Docker container and generate report
 docker-run:
 	mkdir -p report
-	docker run --rm -v "/$(pwd)/report:/home/rstudio/project/report" smathew2003/bacterial-coinfection:latest
+	docker run --rm -v "/$$(pwd)/report:/home/rstudio/project/report" smathew2003/bacterial-coinfection:latest
 	
