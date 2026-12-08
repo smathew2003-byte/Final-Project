@@ -7,11 +7,11 @@ The report includes descriptive tables and figures examining the prevalence of b
 
 | File/Directory | Description |
 |---|---|
-| `data/` | Contains the raw dataset |
-| `code/make_table.R` | Generates the  table |
-| `code/make_figure.R` | Generates the figure |
-| `code/render_report.R` | Renders the final HTML report |
-| `output/` | Stores generated tables and figures |
+| `Data/` | Contains the raw dataset |
+| `Code/make_table.R` | Generates the  table |
+| `Code/make_figure.R` | Generates the figure |
+| `Code/render_report.R` | Renders the final HTML report |
+| `Output/` | Stores generated tables and figures |
 | `Makefile` | Defines the workflow for generating the report |
 | `report.Rmd` | R Markdown source file for the report |
 | `renv.lock` | Records R package dependencies |
